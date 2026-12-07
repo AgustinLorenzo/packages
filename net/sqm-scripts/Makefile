@@ -8,13 +8,13 @@
 include $(TOPDIR)/rules.mk
 
 PKG_NAME:=sqm-scripts
-PKG_SOURCE_VERSION:=77cf89e82ced9b215cc02f64fd471f5278b7d031
+PKG_SOURCE_VERSION:=5e594b9d10ee88de8153337acc5d6973b22db849
 PKG_VERSION:=1.8.0
 PKG_RELEASE:=1
 
 PKG_SOURCE_PROTO:=git
-PKG_SOURCE_URL:=https://github.com/tohojo/sqm-scripts
-PKG_MIRROR_HASH:=65322cd90305838d6aab49b433e37b4601b603184bfe2442bee6c996d2bf7ade
+PKG_SOURCE_URL:=https://github.com/JuliusBairaktaris/sqm-scripts
+PKG_MIRROR_HASH:=291d06a4ef2b607bd5b1b8f29c604bbcf5a67ece48e6c13014327c0d6cdd8f8b
 
 PKG_MAINTAINER:=Toke Høiland-Jørgensen <toke@toke.dk>
 PKG_LICENSE:=GPL-2.0-only
